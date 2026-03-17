@@ -1,0 +1,26 @@
+<html>
+<head>
+    <title>lalla</title>
+</head>
+<body>
+    <h2>It is ordered list:</h2>
+    <ol>
+        <li>fruit</li>
+        <li>beverages</li>
+        <li>water</li>
+    </ol>
+    <h2> it is unordered list:</h2>
+    <ul>
+        <li>cricket</li>
+        <li>football</li>
+        <li>table tennis</li>
+    </ul>
+    <h2>it is description list:</h2>
+    <dl>
+        <dt>cricket</dt>
+        <dd>a popular game</dd>
+        <dt>football</dt>
+        <dd> it is a team game</dd>
+    </dl>
+</body>
+</html>
